@@ -84,3 +84,4 @@ __pycache__
 # Rust
 target/
 **/*.rs.bk
+firmware-local/
