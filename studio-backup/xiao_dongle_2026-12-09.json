@@ -1,0 +1,1685 @@
+{
+ "device_info": {
+  "request_id": 1,
+  "core": {
+   "get_device_info": {
+    "name": "Xiao_Dongle_O",
+    "serial_number": "JkO9p7+kXyI="
+   }
+  }
+ },
+ "lock_state": {
+  "request_id": 2,
+  "core": {
+   "get_lock_state": "ZMK_STUDIO_CORE_LOCK_STATE_UNLOCKED"
+  }
+ },
+ "unsaved_changes": {
+  "request_id": 3,
+  "keymap": {
+   "check_unsaved_changes": false
+  }
+ },
+ "physical_layouts": {
+  "request_id": 4,
+  "keymap": {
+   "get_physical_layouts": {
+    "active_layout_index": 1,
+    "layouts": [
+     {
+      "name": "5 Column",
+      "keys": [
+       {
+        "width": 100,
+        "height": 100,
+        "y": 37,
+        "x": 0,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 100,
+        "y": 12,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 200,
+        "y": 0,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 300,
+        "y": 12,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 400,
+        "y": 24,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 700,
+        "y": 24,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 800,
+        "y": 12,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 900,
+        "y": 0,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 1000,
+        "y": 12,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 1100,
+        "y": 37,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "y": 137,
+        "x": 0,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 100,
+        "y": 112,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 200,
+        "y": 100,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 300,
+        "y": 112,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 400,
+        "y": 124,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 700,
+        "y": 124,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 800,
+        "y": 112,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 900,
+        "y": 100,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 1000,
+        "y": 112,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 1100,
+        "y": 137,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "y": 237,
+        "x": 0,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 100,
+        "y": 212,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 200,
+        "y": 200,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 300,
+        "y": 212,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 400,
+        "y": 224,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 700,
+        "y": 224,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 800,
+        "y": 212,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 900,
+        "y": 200,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 1000,
+        "y": 212,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 1100,
+        "y": 237,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 250,
+        "y": 312,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 350,
+        "y": 312,
+        "r": 1200,
+        "rx": 350,
+        "ry": 412
+       },
+       {
+        "width": 100,
+        "height": 150,
+        "x": 448,
+        "y": 283,
+        "r": 2400,
+        "rx": 448,
+        "ry": 433
+       },
+       {
+        "width": 100,
+        "height": 150,
+        "x": 652,
+        "y": 283,
+        "r": -2400,
+        "rx": 752,
+        "ry": 433
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 750,
+        "y": 312,
+        "r": -1200,
+        "rx": 850,
+        "ry": 412
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 850,
+        "y": 312,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       }
+      ]
+     },
+     {
+      "name": "6 Column",
+      "keys": [
+       {
+        "width": 100,
+        "height": 100,
+        "y": 37,
+        "x": 0,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 100,
+        "y": 37,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 200,
+        "y": 12,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 300,
+        "y": 0,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 400,
+        "y": 12,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 500,
+        "y": 24,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 800,
+        "y": 24,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 900,
+        "y": 12,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 1000,
+        "y": 0,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 1100,
+        "y": 12,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 1200,
+        "y": 37,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 1300,
+        "y": 37,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "y": 137,
+        "x": 0,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 100,
+        "y": 137,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 200,
+        "y": 112,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 300,
+        "y": 100,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 400,
+        "y": 112,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 500,
+        "y": 124,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 800,
+        "y": 124,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 900,
+        "y": 112,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 1000,
+        "y": 100,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 1100,
+        "y": 112,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 1200,
+        "y": 137,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 1300,
+        "y": 137,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "y": 237,
+        "x": 0,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 100,
+        "y": 237,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 200,
+        "y": 212,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 300,
+        "y": 200,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 400,
+        "y": 212,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 500,
+        "y": 224,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 800,
+        "y": 224,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 900,
+        "y": 212,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 1000,
+        "y": 200,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 1100,
+        "y": 212,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 1200,
+        "y": 237,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 1300,
+        "y": 237,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 350,
+        "y": 312,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 450,
+        "y": 312,
+        "r": 1200,
+        "rx": 450,
+        "ry": 412
+       },
+       {
+        "width": 100,
+        "height": 150,
+        "x": 548,
+        "y": 283,
+        "r": 2400,
+        "rx": 548,
+        "ry": 433
+       },
+       {
+        "width": 100,
+        "height": 150,
+        "x": 752,
+        "y": 283,
+        "r": -2400,
+        "rx": 852,
+        "ry": 433
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 850,
+        "y": 312,
+        "r": -1200,
+        "rx": 950,
+        "ry": 412
+       },
+       {
+        "width": 100,
+        "height": 100,
+        "x": 950,
+        "y": 312,
+        "r": 0,
+        "rx": 0,
+        "ry": 0
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "keymap": {
+  "request_id": 5,
+  "keymap": {
+   "get_keymap": {
+    "layers": [
+     {
+      "name": "BAS",
+      "bindings": [
+       {
+        "behavior_id": 17,
+        "param1": 458793,
+        "param2": 458795
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013204,
+        "param2": 458772
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013210,
+        "param2": 458778
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013192,
+        "param2": 458760
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013205,
+        "param2": 458773
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013207,
+        "param2": 458775
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013212,
+        "param2": 458780
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013208,
+        "param2": 458776
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013196,
+        "param2": 458764
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013202,
+        "param2": 458770
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013203,
+        "param2": 458771
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013231,
+        "param2": 458799
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458979,
+        "param2": 0
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013188,
+        "param2": 458756
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013206,
+        "param2": 458774
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013191,
+        "param2": 458759
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013193,
+        "param2": 458761
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013194,
+        "param2": 458762
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013195,
+        "param2": 458763
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013197,
+        "param2": 458765
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013198,
+        "param2": 458766
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013199,
+        "param2": 458767
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013235,
+        "param2": 458803
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013236,
+        "param2": 458804
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458976,
+        "param2": 0
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013213,
+        "param2": 458781
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013211,
+        "param2": 458779
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013190,
+        "param2": 458758
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013209,
+        "param2": 458777
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013189,
+        "param2": 458757
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013201,
+        "param2": 458769
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013200,
+        "param2": 458768
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013238,
+        "param2": 458806
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013239,
+        "param2": 458807
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013240,
+        "param2": 458808
+       },
+       {
+        "behavior_id": 17,
+        "param1": 34013229,
+        "param2": 458797
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458978,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458792,
+        "param2": 0
+       },
+       {
+        "behavior_id": 8,
+        "param1": 1,
+        "param2": 0
+       },
+       {
+        "behavior_id": 8,
+        "param1": 2,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458796,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458794,
+        "param2": 0
+       }
+      ],
+      "id": 0
+     },
+     {
+      "id": 1,
+      "name": "LOW",
+      "bindings": [
+       {
+        "behavior_id": 4,
+        "param1": 458793,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 34013214,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 34013215,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 1074200584,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458802,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 34013218,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 34013219,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 34013220,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 34013221,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 34013222,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 34013223,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 1074200621,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 1074200596,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458782,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458783,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458784,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458785,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458786,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458787,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458788,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458789,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458790,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458791,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458800,
+        "param2": 0
+       },
+       {
+        "behavior_id": 18,
+        "param1": 0,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 1074200613,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 1074200614,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 1074200612,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 1074200615,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 1107755056,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458852,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 34013284,
+        "param2": 0
+       },
+       {
+        "behavior_id": 18,
+        "param1": 0,
+        "param2": 0
+       },
+       {
+        "behavior_id": 18,
+        "param1": 0,
+        "param2": 0
+       },
+       {
+        "behavior_id": 18,
+        "param1": 0,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 34013232,
+        "param2": 0
+       },
+       {
+        "behavior_id": 18,
+        "param1": 0,
+        "param2": 0
+       },
+       {
+        "behavior_id": 18,
+        "param1": 0,
+        "param2": 0
+       },
+       {
+        "behavior_id": 18,
+        "param1": 0,
+        "param2": 0
+       },
+       {
+        "behavior_id": 18,
+        "param1": 0,
+        "param2": 0
+       },
+       {
+        "behavior_id": 18,
+        "param1": 0,
+        "param2": 0
+       },
+       {
+        "behavior_id": 18,
+        "param1": 0,
+        "param2": 0
+       }
+      ]
+     },
+     {
+      "id": 2,
+      "name": "RAI",
+      "bindings": [
+       {
+        "behavior_id": 4,
+        "param1": 458828,
+        "param2": 0
+       },
+       {
+        "behavior_id": 20,
+        "param1": 0,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458811,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458812,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458813,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458814,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458815,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458816,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458817,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458818,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458819,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458820,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458805,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 34013237,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 34013234,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 34013216,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 34013217,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458798,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458826,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458832,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458833,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458834,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458831,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458829,
+        "param2": 0
+       },
+       {
+        "behavior_id": 18,
+        "param1": 0,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 1074200676,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 1074200607,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 1074200608,
+        "param2": 0
+       },
+       {
+        "behavior_id": 65535,
+        "param1": 1,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 34013230,
+        "param2": 0
+       },
+       {
+        "behavior_id": 20,
+        "param1": 0,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 1074200592,
+        "param2": 0
+       },
+       {
+        "behavior_id": 18,
+        "param1": 0,
+        "param2": 0
+       },
+       {
+        "behavior_id": 18,
+        "param1": 0,
+        "param2": 0
+       },
+       {
+        "behavior_id": 18,
+        "param1": 0,
+        "param2": 0
+       },
+       {
+        "behavior_id": 4,
+        "param1": 458822,
+        "param2": 0
+       },
+       {
+        "behavior_id": 18,
+        "param1": 0,
+        "param2": 0
+       },
+       {
+        "behavior_id": 18,
+        "param1": 0,
+        "param2": 0
+       },
+       {
+        "behavior_id": 18,
+        "param1": 0,
+        "param2": 0
+       },
+       {
+        "behavior_id": 18,
+        "param1": 0,
+        "param2": 0
+       },
+       {
+        "behavior_id": 18,
+        "param1": 0,
+        "param2": 0
+       },
+       {
+        "behavior_id": 19,
+        "param1": 0,
+        "param2": 0
+       }
+      ]
+     }
+    ],
+    "max_layer_name_length": 20,
+    "available_layers": 0
+   }
+  }
+ },
+ "behaviors": [
+  {
+   "id": 1,
+   "display_name": "Bluetooth",
+   "metadata": [
+    {
+     "param1": [
+      {
+       "name": "Next Profile",
+       "constant": 1
+      },
+      {
+       "name": "Previous Profile",
+       "constant": 2
+      },
+      {
+       "name": "Clear All Profiles",
+       "constant": 4
+      },
+      {
+       "name": "Clear Selected Profile",
+       "constant": 0
+      }
+     ],
+     "param2": []
+    },
+    {
+     "param1": [
+      {
+       "name": "Select Profile",
+       "constant": 3
+      },
+      {
+       "name": "Disconnect Profile",
+       "constant": 5
+      }
+     ],
+     "param2": [
+      {
+       "name": "Profile",
+       "range": {
+        "max": 3,
+        "min": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "display_name": "Caps Word",
+   "metadata": []
+  },
+  {
+   "id": 3,
+   "display_name": "External Power",
+   "metadata": []
+  },
+  {
+   "id": 4,
+   "display_name": "Key Press",
+   "metadata": [
+    {
+     "param1": [
+      {
+       "name": "Key",
+       "hid_usage": {
+        "keyboard_max": 255,
+        "consumer_max": 255
+       }
+      }
+     ],
+     "param2": []
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "display_name": "Grave/Escape",
+   "metadata": []
+  },
+  {
+   "id": 6,
+   "display_name": "Key Repeat",
+   "metadata": []
+  },
+  {
+   "id": 7,
+   "display_name": "Key Toggle",
+   "metadata": [
+    {
+     "param1": [
+      {
+       "name": "Key",
+       "hid_usage": {
+        "keyboard_max": 255,
+        "consumer_max": 255
+       }
+      }
+     ],
+     "param2": []
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "display_name": "Momentary Layer",
+   "metadata": [
+    {
+     "param1": [
+      {
+       "name": "Layer",
+       "layer_id": {}
+      }
+     ],
+     "param2": []
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "display_name": "Layer-Tap",
+   "metadata": [
+    {
+     "param1": [
+      {
+       "name": "Layer",
+       "layer_id": {}
+      }
+     ],
+     "param2": [
+      {
+       "name": "Key",
+       "hid_usage": {
+        "keyboard_max": 255,
+        "consumer_max": 255
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "display_name": "Output Selection",
+   "metadata": [
+    {
+     "param1": [
+      {
+       "name": "Toggle Outputs",
+       "constant": 0
+      },
+      {
+       "name": "USB Output",
+       "constant": 1
+      },
+      {
+       "name": "BLE Output",
+       "constant": 2
+      }
+     ],
+     "param2": []
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "display_name": "Sticky Key",
+   "metadata": [
+    {
+     "param1": [
+      {
+       "name": "Key",
+       "hid_usage": {
+        "keyboard_max": 255,
+        "consumer_max": 255
+       }
+      }
+     ],
+     "param2": []
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "display_name": "Sticky Layer",
+   "metadata": [
+    {
+     "param1": [
+      {
+       "name": "Layer",
+       "layer_id": {}
+      }
+     ],
+     "param2": []
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "display_name": "Studio Unlock",
+   "metadata": []
+  },
+  {
+   "id": 14,
+   "display_name": "Reset",
+   "metadata": []
+  },
+  {
+   "id": 15,
+   "display_name": "To Layer",
+   "metadata": [
+    {
+     "param1": [
+      {
+       "name": "Layer",
+       "layer_id": {}
+      }
+     ],
+     "param2": []
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "display_name": "Toggle Layer",
+   "metadata": [
+    {
+     "param1": [
+      {
+       "name": "Layer",
+       "layer_id": {}
+      }
+     ],
+     "param2": []
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "display_name": "Mod-Tap",
+   "metadata": [
+    {
+     "param1": [
+      {
+       "name": "Key",
+       "hid_usage": {
+        "keyboard_max": 255,
+        "consumer_max": 255
+       }
+      }
+     ],
+     "param2": [
+      {
+       "name": "Key",
+       "hid_usage": {
+        "keyboard_max": 255,
+        "consumer_max": 255
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "display_name": "Transparent",
+   "metadata": []
+  },
+  {
+   "id": 19,
+   "display_name": "Bootloader",
+   "metadata": []
+  },
+  {
+   "id": 20,
+   "display_name": "None",
+   "metadata": []
+  }
+ ]
+}

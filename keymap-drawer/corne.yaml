@@ -12,7 +12,7 @@ layers:
   - {t: I, h: Sft+I}
   - {t: O, h: Sft+O}
   - {t: P, h: Sft+P}
-  - {t: '{', h: 'Sft+{'}
+  - {t: '[', h: 'Sft+['}
   - LEFT WIN
   - {t: A, h: Sft+A}
   - {t: S, h: Sft+S}
@@ -67,7 +67,7 @@ layers:
   - '8'
   - '9'
   - '0'
-  - '}'
+  - ']'
   - {t: ▽, type: trans}
   - AltGr+8
   - AltGr+9

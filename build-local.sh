@@ -4,6 +4,9 @@
 #   ./build-local.sh setup            # one-time: west workspace + Zephyr SDK (ARM only)
 #   ./build-local.sh update           # pull newer zmk/zephyr/modules per config/west.yml
 #   ./build-local.sh list             # list all targets from build.yaml
+#   ./build-local.sh studio-backup /dev/ttyACMx [out.json]
+#                                     # read the keymap (incl. ZMK Studio changes)
+#                                     # from a connected central/dongle, read-only
 #   ./build-local.sh build [NAME...]  # build given artifact names (default: all)
 #   ./build-local.sh build -p NAME    # pristine (clean) build
 #   ./build-local.sh build --log NAME # debug build with USB logging -> NAME_log.uf2
@@ -158,10 +161,23 @@ cmd_build() {
   ((${#failed[@]} == 0)) || { echo "FAILED (${#failed[@]}): ${failed[*]}" >&2; exit 1; }
 }
 
+cmd_studio_backup() {
+  local dev="${1:?serial device, e.g. /dev/ttyACM0}"
+  local out="${2:-$CONFIG_REPO/studio-backup/$(date +%F_%H%M%S).json}"
+  local gen; gen="$(mktemp -d)"
+  local proto="$WS/modules/msgs/zmk-studio-messages/proto/zmk"
+  "$WS/tools/bin/protoc" -I "$proto" --python_out="$gen" "$proto"/*.proto
+  mkdir -p "$(dirname "$out")"
+  STUDIO_PB_DIR="$gen" py -I "$CONFIG_REPO/tools/studio_backup.py" "$dev" "$out"
+  rm -rf "$gen"
+  echo "Saved: $out"
+}
+
 case "${1:-}" in
   setup)  cmd_setup ;;
   update) cmd_update ;;
   list)   cmd_list ;;
   build)  shift; cmd_build "$@" ;;
+  studio-backup) shift; cmd_studio_backup "$@" ;;
   *) sed -n '2,13p' "$0"; exit 1 ;;
 esac
