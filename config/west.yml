@@ -9,5 +9,9 @@ manifest:
       remote: zmkfirmware
       revision: 603bc3c75759ae59ead26d7e772f91157833a2e8  # main, 2026-12-06
       import: app/west.yml
+    # RGB LED status on the MDK dongle (battery of the halves, connection)
+    - name: zmk-rgbled-widget
+      url: https://github.com/caksoylar/zmk-rgbled-widget
+      revision: e6b467792a1dabef8cfa5c9fd26bfefc9c16662b  # main, 2026-07-09
   self:
     path: config

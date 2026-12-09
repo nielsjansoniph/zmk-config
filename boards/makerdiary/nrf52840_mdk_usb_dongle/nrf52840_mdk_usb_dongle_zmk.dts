@@ -1,0 +1,66 @@
+/*
+ * makerdiary nRF52840 MDK USB Dongle with the UF2 bootloader (no SoftDevice).
+ * https://wiki.makerdiary.com/nrf52840-mdk-usb-dongle/programming/uf2boot/
+ *
+ * Flash layout (UF2 bootloader without SoftDevice):
+ *   0x00000000 MBR                      (4 kB)
+ *   0x00001000 Application              (940 kB)
+ *   0x000ec000 Storage (ZMK settings)   (32 kB)
+ *   0x000f4000 UF2 bootloader + config  (48 kB)
+ *
+ * Bootloader: hold the button while plugging in -> LED green, drive UF2BOOT.
+ */
+
+#include <../boards/makerdiary/nrf52840_mdk_usb_dongle/nrf52840_mdk_usb_dongle.dts>
+#include <common/nordic/nrf52840_uf2_boot_mode.dtsi>
+
+/ {
+    chosen {
+        zephyr,code-partition = &code_partition;
+        /delete-property/ zephyr,ieee802154;
+    };
+
+    aliases {
+        /* used by zmk-rgbled-widget */
+        led-red = &led0_red;
+        led-green = &led0_green;
+        led-blue = &led0_blue;
+    };
+};
+
+/* Replace the MCUboot layout of the Zephyr board with the UF2 layout */
+&flash0 {
+    /delete-node/ partitions;
+
+    partitions {
+        compatible = "fixed-partitions";
+        #address-cells = <1>;
+        #size-cells = <1>;
+
+        mbr_partition: partition@0 {
+            label = "MBR";
+            read-only;
+            reg = <0x00000000 0x00001000>;
+        };
+
+        code_partition: partition@1000 {
+            label = "Application";
+            reg = <0x00001000 0x000eb000>;
+        };
+
+        storage_partition: partition@ec000 {
+            label = "storage";
+            reg = <0x000ec000 0x00008000>;
+        };
+
+        boot_partition: partition@f4000 {
+            label = "UF2";
+            read-only;
+            reg = <0x000f4000 0x0000c000>;
+        };
+    };
+};
+
+/* Not needed for a keyboard dongle */
+&ieee802154 { status = "disabled"; };
+&uart0 { status = "disabled"; };
