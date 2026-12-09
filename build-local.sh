@@ -6,6 +6,10 @@
 #   ./build-local.sh list             # list all targets from build.yaml
 #   ./build-local.sh build [NAME...]  # build given artifact names (default: all)
 #   ./build-local.sh build -p NAME    # pristine (clean) build
+#   ./build-local.sh build --log NAME # debug build with USB logging -> NAME_log.uf2
+#                                     # (read with: screen /dev/ttyACM0 or tio /dev/ttyACM0)
+#
+# Extra CMake args for a one-off build: EXTRA_CMAKE_ARGS="-DCONFIG_X=y" ./build-local.sh build ...
 #
 # Firmware ends up in ./firmware-local/<artifact-name>.uf2
 #
@@ -120,8 +124,10 @@ EOF
 cmd_list() { targets | awk -F'\x1f' '{printf "%-36s %-20s %s\n", $1, $2, $3}'; }
 
 cmd_build() {
-  local pristine=() wanted=()
-  for a in "$@"; do [[ "$a" == "-p" ]] && pristine=(-p always) || wanted+=("$a"); done
+  local pristine=() wanted=() log=""
+  for a in "$@"; do
+    case "$a" in -p) pristine=(-p always) ;; --log) log=1 ;; *) wanted+=("$a") ;; esac
+  done
   export ZEPHYR_SDK_INSTALL_DIR="$SDK_DIR" PATH="$VENV/bin:$WS/tools/bin:$PATH"
   local extra; extra="$(printf '%s;' "$CONFIG_REPO" $(local_modules))"; extra="${extra%;}"
   mkdir -p "$OUT"
@@ -129,13 +135,18 @@ cmd_build() {
   while IFS=$'\x1f' read -r name board shield snippet cargs; do
     if ((${#wanted[@]})) && [[ ! " ${wanted[*]} " == *" $name "* ]]; then continue; fi
     found=$((found+1))
+    if [[ -n "$log" ]]; then
+      name="${name}_log"
+      # USB logging replaces the Studio-over-USB snippet
+      snippet="zmk-usb-logging"
+    fi
     echo; echo "=== $name  ($board / ${shield:-no shield})"
     local args=(-s "$WS/zmk/app" -d "$WS/build/$name" -b "$board" "${pristine[@]}")
     [[ -n "$snippet" ]] && args+=(-S "$snippet")
     local cm=(-DZMK_CONFIG="$CONFIG_REPO/config" -DZMK_EXTRA_MODULES="$extra")
     [[ -n "$shield" ]] && cm+=(-DSHIELD="$shield")
     # cmake-args from build.yaml are shell-quoted (e.g. -DX=\"Name\")
-    eval "cm+=($cargs)"
+    eval "cm+=($cargs ${EXTRA_CMAKE_ARGS:-})"
     if (cd "$WS" && west build "${args[@]}" -- "${cm[@]}"); then
       local f="$WS/build/$name/zephyr/zmk.uf2"
       [[ -f "$f" ]] || f="$WS/build/$name/zephyr/zmk.bin"

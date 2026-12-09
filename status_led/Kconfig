@@ -15,6 +15,10 @@ config ZMK_STATUS_LED_LOW_BATTERY_INTERVAL_MS
     int "Pause between two low battery double flashes (ms)"
     default 10000
 
+config ZMK_STATUS_LED_SELFTEST_MS
+    int "Diagnostics: switch the LED on solid for this long after boot (0 = off)"
+    default 0
+
 config ZMK_STATUS_LED_LOST_GRACE_MS
     int "Wait this long after a disconnect before showing 'connection lost' (ms)"
     default 3000

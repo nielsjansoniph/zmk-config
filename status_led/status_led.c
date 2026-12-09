@@ -67,6 +67,11 @@ static void led_set(bool on) { gpio_pin_set_dt(&led, on ? 1 : 0); }
 static bool is_active(void) { return zmk_activity_get_state() == ZMK_ACTIVITY_ACTIVE; }
 
 static void set_pattern(const uint16_t *p, size_t len) {
+    LOG_DBG("pattern %s",
+            p == pattern_pairing     ? "pairing"
+            : p == pattern_lost      ? "lost"
+            : p == pattern_connected ? "connected"
+                                     : "low battery");
     pattern = p;
     pattern_len = len;
     step = 0;
@@ -145,6 +150,8 @@ static int status_led_listener(const zmk_event_t *eh) {
     const struct zmk_split_peripheral_status_changed *split =
         as_zmk_split_peripheral_status_changed(eh);
     if (split) {
+        LOG_DBG("split connected=%d bonded=%d", split->connected,
+                zmk_split_bt_peripheral_is_bonded());
         if (split->connected) {
             atomic_set(&show_connected, 1);
         } else {
@@ -156,6 +163,7 @@ static int status_led_listener(const zmk_event_t *eh) {
 
     const struct zmk_battery_state_changed *battery = as_zmk_battery_state_changed(eh);
     if (battery) {
+        LOG_DBG("battery %d%%", battery->state_of_charge);
         bool low = battery->state_of_charge > 0 &&
                    battery->state_of_charge < CONFIG_ZMK_STATUS_LED_LOW_BATTERY_PERCENT;
         if (atomic_set(&low_battery, low) != low) {
@@ -166,6 +174,7 @@ static int status_led_listener(const zmk_event_t *eh) {
 
     const struct zmk_activity_state_changed *activity = as_zmk_activity_state_changed(eh);
     if (activity) {
+        LOG_DBG("activity state %d", activity->state);
         if (activity->state != ZMK_ACTIVITY_ACTIVE) {
             /* Switch off right now: on SLEEP, ZMK powers off right after this event */
             led_set(false);
@@ -193,7 +202,18 @@ static int status_led_init(void) {
         return err;
     }
     k_work_init_delayable(&led_work, led_work_handler);
-    request_update();
+#if CONFIG_ZMK_STATUS_LED_SELFTEST_MS > 0
+    LOG_INF("selftest: LED on for %d ms", CONFIG_ZMK_STATUS_LED_SELFTEST_MS);
+    led_set(true);
+    k_work_schedule(&led_work, K_MSEC(CONFIG_ZMK_STATUS_LED_SELFTEST_MS));
+    return 0;
+#endif
+    /*
+     * First evaluation only after the grace period: right after boot the
+     * bond information isn't loaded from flash yet, so the half would
+     * briefly look "not bonded" and flash the pairing pattern.
+     */
+    k_work_schedule(&led_work, K_MSEC(CONFIG_ZMK_STATUS_LED_LOST_GRACE_MS));
     return 0;
 }
 
