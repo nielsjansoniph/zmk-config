@@ -1,0 +1,22 @@
+config ZMK_STATUS_LED
+    bool "Show split peripheral status (pairing, connection lost, low battery) on the board LED"
+    default y
+    depends on ZMK_SPLIT_BLE && !ZMK_SPLIT_ROLE_CENTRAL
+    depends on $(dt_nodelabel_enabled,blue_led) || $(dt_alias_enabled,status-led)
+
+if ZMK_STATUS_LED
+
+config ZMK_STATUS_LED_LOW_BATTERY_PERCENT
+    int "Show the low battery pattern below this battery level (%)"
+    default 20
+    range 1 100
+
+config ZMK_STATUS_LED_LOW_BATTERY_INTERVAL_MS
+    int "Pause between two low battery double flashes (ms)"
+    default 10000
+
+config ZMK_STATUS_LED_LOST_GRACE_MS
+    int "Wait this long after a disconnect before showing 'connection lost' (ms)"
+    default 3000
+
+endif

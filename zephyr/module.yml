@@ -1,3 +1,5 @@
 build:
+  cmake: status_led
+  kconfig: status_led/Kconfig
   settings:
     board_root: .
